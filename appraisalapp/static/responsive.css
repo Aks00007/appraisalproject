@@ -1,0 +1,149 @@
+/* Loaded after each page's own <style>, so these rules replace the fixed pixel sizes. */
+*, *::before, *::after { box-sizing: border-box; }
+img { max-width: 100%; }
+body { overflow-wrap: break-word; }
+#outer { width: 100%; height: auto; min-height: 100vh; }
+
+/* ---------- Public pages: navbar ---------- */
+.public #nav ul { flex-wrap: wrap; gap: 4px clamp(8px, 5vw, 80px); margin: 0; padding: 0; }
+.public #nav ul li { margin: 0; }
+.public #nav ul li a { display: inline-block; padding: 8px 6px; font-size: clamp(16px, 2vw, 20px); }
+
+/* ---------- Home, About, Contact ---------- */
+.page-home #outer { background-size: 100% 735px; background-repeat: no-repeat; }
+.page-about #body, .page-contact #body { background-size: 100% 500px; background-repeat: no-repeat; }
+.landing #body {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  width: 100%; max-width: 1520px; height: auto; margin: 0 auto;
+}
+.landing #body > br, .landing #right > br, .landing #footer > br,
+.landing #about > br, .landing #contact > br,
+.landing #about-left > br, .landing #contact-left > br,
+.landing #contact-right > br, .landing #contact-details > br:not(i + br) { display: none; }
+.landing #left, .landing #right { float: none; height: auto; min-width: 0; }
+.landing #left { flex: 1 1 480px; width: auto; padding: 32px 5%; }
+.landing #left > p { font-size: clamp(36px, 6vw, 80px) !important; line-height: 1.15; }
+.landing #right { flex: 1 1 360px; display: flex; justify-content: center; padding: 16px; }
+.landing #employee {
+  width: 100%; max-width: 520px; height: auto; aspect-ratio: 5 / 4; margin: 0;
+  background-size: contain; background-position: center;
+}
+
+.page-home #brands { float: none; width: 100%; height: auto; margin: 0; padding: 40px 4% 0; gap: 16px; align-items: center; }
+.page-home #brands p { flex: none; margin: 0; }
+.page-home #brands marquee { min-width: 0; }
+.page-home .icon { margin-left: 48px; max-height: 60px; max-width: none; }
+
+.page-home #report, .page-home #self { width: 100%; height: auto; margin: 112px 0 16px; padding: 0 5%; text-align: center; }
+.page-home #report p, .page-home #self p { font-size: clamp(28px, 4vw, 50px); }
+.page-home #report_left, .page-home #self_left {
+  float: none; flex: 1 1 420px; max-width: 650px; height: auto; aspect-ratio: 13 / 10;
+  margin: 0 16px; background-repeat: no-repeat; background-position: center;
+}
+.page-home #report_right, .page-home #self_right { float: none; flex: 1 1 360px; max-width: 650px; width: auto; height: auto; margin: 0; padding: 0 20px; }
+.page-home #report-down {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 24px;
+  width: 92%; max-width: 1000px; height: auto; margin: 64px auto 0; padding: 32px 20px; text-align: center;
+}
+.page-home #report-down > br { display: none; }
+.page-home #report-down > p { flex: 1 1 280px; margin: 0; font-size: clamp(26px, 4vw, 40px) !important; }
+.page-home #report-down > br + a, .page-home #report-down > a { flex: 1 1 100%; }
+.page-home #rep-left { float: none; width: 100%; max-width: 400px; height: auto; aspect-ratio: 1; margin: 0; background-position: center; }
+.page-home #view { width: 100%; max-width: 300px; margin: 0; }
+
+.page-about #about, .page-contact #contact { float: none; flex: 1 1 100%; width: 100%; height: auto; margin: 32px 0 0; text-align: center; }
+.page-about #about p, .page-contact #contact p { padding: 0; font-size: clamp(32px, 4vw, 50px); }
+.page-about #about-left, .page-contact #contact-left { float: none; display: block; flex: 1 1 440px; width: auto; max-width: 800px; height: auto; margin: 0; padding: 0 20px; }
+.page-about #about-right, .page-contact #contact-right { float: none; flex: 1 1 320px; max-width: 600px; height: auto; margin: 0; padding: 0 20px; }
+.page-about #about-icon, .page-contact #contact-icon { width: 100%; height: auto; aspect-ratio: 1; margin: 0; background-position: center; }
+.page-contact #contact-details { width: 100%; max-width: 600px; height: auto; margin: 16px auto; padding: 40px 20px; text-align: center; }
+.page-contact #contact-details i { display: inline-block; max-width: 100%; overflow-wrap: anywhere; line-height: 1.5; margin: 0; padding: 8px 0; }
+
+.landing #footer {
+  display: flex; flex-wrap: wrap; justify-content: center; align-content: center;
+  flex: 1 1 100%; width: 92%; max-width: 1350px; height: auto; margin: 64px auto 0; padding: 48px 20px 16px; text-align: center;
+}
+.landing #para { flex: 1 1 100%; margin: 0 0 24px; font-size: clamp(32px, 5vw, 70px); }
+.landing #email-1 { flex: 1 1 220px; max-width: 450px; min-width: 0; height: 60px; margin: 0; padding: 0 16px; }
+.landing a#signup { flex: none; height: auto; width: auto; border: 0; background: none; }
+.landing input#signup { width: 180px; }
+.landing #footer-text { flex: 1 1 100%; margin: 48px 0 0; font-size: 16px; }
+
+/* ---------- Login and Register ---------- */
+.auth #body { display: flex; justify-content: center; width: 92%; height: auto; margin: 32px auto; padding-bottom: 8px; }
+.auth #left, .auth #right { float: none; height: auto; min-width: 0; }
+.auth hr { margin-left: 0 !important; margin-right: 0; width: 100% !important; }
+.auth .box, .auth #usertype { width: 100%; margin-left: 0; }
+
+.page-login #body { max-width: 800px; }
+.page-login #left { flex: 1 1 0; width: auto; padding: 16px 32px; }
+.page-login #right { flex: 1 1 0; width: auto; display: flex; align-items: center; }
+.page-login .carousel { width: 100%; margin: 0; }
+.page-login .login-options { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+.page-login #login { width: 100%; margin: 16px 0; }
+.page-login .switch { text-align: center; }
+
+.page-register #body { max-width: 1370px; }
+.page-register #left { flex: 0 1 550px; width: auto; display: flex; align-items: center; justify-content: center; }
+.page-register #left img { width: 60%; height: auto; margin: 0; }
+.page-register #right { flex: 1 1 560px; width: auto; padding: 16px 32px; }
+.page-register table, .page-register tbody { display: block; width: 100%; }
+.page-register tr { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); column-gap: 32px; }
+.page-register td { display: block; }
+.page-register #buttons { width: 100%; height: auto; justify-content: center; gap: 16px; }
+.page-register #registration, .page-register #reset { float: none; flex: 1; max-width: 200px; margin: 0; }
+.page-register .switch { text-align: center; margin-top: 12px; }
+
+@media (max-width: 767px) {
+  .page-login #body, .page-register #body { flex-direction: column; }
+  .page-login #left, .page-register #right { flex: none; width: 100%; border-radius: 15px; background-color: white; padding: 16px 24px; }
+  .page-login #right, .page-register #left { display: none; }
+}
+
+/* ---------- Dashboards ---------- */
+.dash #navbar .navbar > .container-fluid { flex-wrap: nowrap; justify-content: flex-start; gap: 8px; }
+.dash #navtoggler { padding: 4px 8px; }
+.dash .navbar-brand { min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; font-size: clamp(16px, 4.5vw, 20px); }
+.dash .user-menu { margin: 0 0 0 auto; padding: 0; flex: none; }
+.dash .user-menu .dropdown-menu { right: 0; left: auto; }
+.dash #body { width: 100%; height: auto; margin: 0; padding: 24px clamp(12px, 3vw, 32px); }
+.dash #body h1 { margin: 0; text-align: center; font-size: clamp(24px, 4vw, 40px); }
+.dash .table { width: 100%; }
+.dash .table input:not([type="submit"]), .dash .table textarea, .dash .table select { width: 100%; max-width: 420px; }
+.dash .data-table td, .dash .data-table th { min-width: 120px; }
+
+.page-dash-home #body {
+  margin: 0 auto;
+  padding: 0; background-position: top center;
+}
+
+.page-doctor #body { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 24px; }
+.page-doctor #body > h1 { flex: 1 1 100%; }
+.page-doctor #body > br { display: none; }
+.page-doctor .card { float: none; height: auto; margin: 0; max-width: 100%; }
+.page-doctor .card ul { margin: 0; padding: 0; }
+
+@media (max-width: 575px) {
+  .dash .form-table, .dash .form-table tbody, .dash .form-table tr,
+  .dash .form-table th, .dash .form-table td { display: block; width: 100%; }
+  .dash .form-table th { border-bottom: 0; padding-bottom: 0; }
+}
+
+/* Shape of each dashboard illustration */
+.page-dash-home #body { max-width: 900px; }
+.page-dash-home.admin #body { aspect-ratio: 752 / 580; }
+.page-dash-home.employee #body { aspect-ratio: 539 / 397; }
+
+.dash .table-responsive { clear: both; }
+.dash .user-menu { white-space: nowrap; }
+
+@media (max-width: 575px) {
+  .dash .navbar-brand { font-size: 16px; }
+  .dash .navbar-brand img { display: none !important; }
+  .dash .user-menu > li > a { font-size: 16px !important; }
+  .page-home #brands { flex-direction: column; }
+  .page-home #brands marquee { width: 100%; }
+}
+@media (max-width: 767px) {
+  .page-about #body, .page-contact #body { background-size: 100% 640px; }
+}

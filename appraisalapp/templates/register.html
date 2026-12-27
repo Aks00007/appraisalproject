@@ -140,9 +140,10 @@
             outline: none;
         }
     </style>
+  <link rel="stylesheet" href="{% static 'responsive.css' %}">
 </head>
 
-<body>
+<body class="public auth page-register">
     <div id="outer">
         <!-- outer start -->
 
@@ -251,8 +252,7 @@
                         <input type="submit" value="Register" id="registration" />
                         <input type="reset" value="Reset" id="reset" />
                     </div>
-                    <p style="color: black;">
-                        &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;
+                    <p class="switch" style="color: black;">
                         Already a member?
                         <a href="{% url 'appraisalapp:login' %}" style="color: grey; text-decoration: none">Login</a>
                     </p>

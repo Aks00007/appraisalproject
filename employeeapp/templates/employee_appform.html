@@ -61,9 +61,10 @@
             background-size: cover;
         }
     </style>
+  <link rel="stylesheet" href="{% static 'responsive.css' %}">
 </head>
 
-<body>
+<body class="dash">
     <div id="outer">
         <!-- outer start -->
         <div id="navbar">
@@ -73,15 +74,14 @@
                     <button class="navbar-toggler" id="navtoggler" type="button" data-bs-toggle="offcanvas"
                         data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
                         aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon">
-                            <a class="navbar-brand" id="nav-title" href="#">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <a class="navbar-brand" href="#">
                                 <img src="{% static 'logo.png' %}" alt="Logo" width="30" height="30"
                                     class="d-inline-block align-text-top">
                                 &nbsp;
                                 Employee Dashboard
                             </a>
-                        </span>
-                    </button>
                     <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
                         aria-labelledby="offcanvasNavbarLabel">
                         <div class="offcanvas-header">
@@ -129,7 +129,7 @@
                             </ul>
                         </div>
                     </div>
-                    <ul>
+                    <ul class="user-menu">
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                                 aria-expanded="false" style="font-size: 20px;"><i class="fa-solid fa-user"></i>
@@ -154,7 +154,8 @@
 
             <form method="POST">
                 {% csrf_token %}
-                <table class="table">
+                <div class="table-responsive">
+                <table class="table form-table">
                     <tr>
                         <th scope="col">Appraisee User ID :</th>
                         <td><input type="text" name="appraiseeuserid"></td>
@@ -184,6 +185,7 @@
                         <td><input type="text" value="{{appraiseruserid}}" name="appraiseruserid"></td>
                     </tr>
                 </table>
+                </div>
                 <input type="submit" name="Submit" id="button">
 
             </form>
